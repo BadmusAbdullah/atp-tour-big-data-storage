@@ -1,0 +1,250 @@
+Code,Name
+AL,Albania
+AF,Afghanistan
+DZ,Algeria
+AD,Andorra
+AT,Austria
+AZ,Azerbaijan
+AU,Australia
+AR,Argentina
+BH,Bahrain
+BD,Bangladesh
+BB,Barbados
+BY,Belarus
+BE,Belgium
+BZ,Belize
+BJ,Benin
+BS,Bahamas
+BT,Bhutan
+AG,Antigua and Barbuda
+AW,Aruba
+AS,American Samoa
+AQ,Antarctica
+AO,Angola
+BM,Bermuda
+BO,"Bolivia, Plurinational State of"
+AM,Armenia
+AI,Anguilla
+BQ,"Bonaire, Sint Eustatius and Saba"
+BW,Botswana
+BV,Bouvet Island
+BR,Brazil
+BA,Bosnia and Herzegovina
+BG,Bulgaria
+BF,Burkina Faso
+BI,Burundi
+IO,British Indian Ocean Territory
+CV,Cabo Verde
+BN,Brunei Darussalam
+CM,Cameroon
+CA,Canada
+KM,Comoros
+CG,Congo
+CD,"Congo, The Democratic Republic of the"
+CK,Cook Islands
+CR,Costa Rica
+HR,Croatia
+CU,Cuba
+CW,Curaçao
+CY,Cyprus
+CZ,Czechia
+CI,Côte d'Ivoire
+DK,Denmark
+CX,Christmas Island
+DM,Dominica
+DO,Dominican Republic
+EC,Ecuador
+EG,Egypt
+KY,Cayman Islands
+TD,Chad
+CL,Chile
+KH,Cambodia
+CC,Cocos (Keeling) Islands
+CN,China
+CF,Central African Republic
+DJ,Djibouti
+SV,El Salvador
+GQ,Equatorial Guinea
+EE,Estonia
+FK,Falkland Islands (Malvinas)
+FO,Faroe Islands
+FJ,Fiji
+FI,Finland
+FR,France
+ER,Eritrea
+SZ,Eswatini
+CO,Colombia
+GA,Gabon
+GM,Gambia
+GE,Georgia
+DE,Germany
+GH,Ghana
+PF,French Polynesia
+GI,Gibraltar
+GF,French Guiana
+GR,Greece
+GL,Greenland
+GD,Grenada
+GP,Guadeloupe
+TF,French Southern Territories
+GG,Guernsey
+GT,Guatemala
+HK,Hong Kong
+ET,Ethiopia
+HU,Hungary
+IN,India
+ID,Indonesia
+IR,"Iran, Islamic Republic of"
+IQ,Iraq
+IE,Ireland
+IM,Isle of Man
+IL,Israel
+IT,Italy
+JM,Jamaica
+JP,Japan
+VA,Holy See (Vatican City State)
+IS,Iceland
+HN,Honduras
+HT,Haiti
+KI,Kiribati
+JO,Jordan
+JE,Jersey
+KE,Kenya
+GY,Guyana
+KP,"Korea, Democratic People's Republic of"
+GW,Guinea-Bissau
+KZ,Kazakhstan
+GN,Guinea
+GU,Guam
+HM,Heard Island and McDonald Islands
+KR,"Korea, Republic of"
+LT,Lithuania
+LU,Luxembourg
+MO,Macao
+MG,Madagascar
+MW,Malawi
+MY,Malaysia
+MV,Maldives
+ML,Mali
+MT,Malta
+MH,Marshall Islands
+MQ,Martinique
+MR,Mauritania
+KW,Kuwait
+LS,Lesotho
+LA,Lao People's Democratic Republic
+KG,Kyrgyzstan
+LR,Liberia
+LV,Latvia
+LY,Libya
+MX,Mexico
+MN,Mongolia
+MS,Montserrat
+MA,Morocco
+MZ,Mozambique
+MM,Myanmar
+NA,Namibia
+NR,Nauru
+NP,Nepal
+NL,Netherlands
+NC,New Caledonia
+NZ,New Zealand
+ME,Montenegro
+YT,Mayotte
+MU,Mauritius
+NI,Nicaragua
+MC,Monaco
+FM,"Micronesia, Federated States of"
+NE,Niger
+NO,Norway
+MP,Northern Mariana Islands
+PK,Pakistan
+PW,Palau
+PS,"Palestine, State of"
+PA,Panama
+PG,Papua New Guinea
+PY,Paraguay
+PE,Peru
+PH,Philippines
+OM,Oman
+PN,Pitcairn
+PT,Portugal
+NF,Norfolk Island
+QA,Qatar
+RO,Romania
+RU,Russian Federation
+RW,Rwanda
+RE,Réunion
+BL,Saint Barthélemy
+SH,"Saint Helena, Ascension and Tristan da Cunha"
+KN,Saint Kitts and Nevis
+LC,Saint Lucia
+MF,Saint Martin (French part)
+PM,Saint Pierre and Miquelon
+PL,Poland
+WS,Samoa
+SM,San Marino
+ST,Sao Tome and Principe
+NG,Nigeria
+VC,Saint Vincent and the Grenadines
+PR,Puerto Rico
+NU,Niue
+MK,North Macedonia
+SA,Saudi Arabia
+SN,Senegal
+SC,Seychelles
+SL,Sierra Leone
+SG,Singapore
+SX,Sint Maarten (Dutch part)
+SK,Slovakia
+SI,Slovenia
+SB,Solomon Islands
+SO,Somalia
+SS,South Sudan
+ES,Spain
+ZA,South Africa
+LK,Sri Lanka
+SR,Suriname
+SJ,Svalbard and Jan Mayen
+SE,Sweden
+CH,Switzerland
+SY,Syrian Arab Republic
+TW,"Taiwan, Province of China"
+RS,Serbia
+TZ,"Tanzania, United Republic of"
+TH,Thailand
+TL,Timor-Leste
+TG,Togo
+TK,Tokelau
+SD,Sudan
+TJ,Tajikistan
+GS,South Georgia and the South Sandwich Islands
+TO,Tonga
+TT,Trinidad and Tobago
+TV,Tuvalu
+TM,Turkmenistan
+TN,Tunisia
+GB,United Kingdom
+US,United States
+UM,United States Minor Outlying Islands
+UY,Uruguay
+TR,Türkiye
+VU,Vanuatu
+VE,"Venezuela, Bolivarian Republic of"
+UA,Ukraine
+VG,"Virgin Islands, British"
+VI,"Virgin Islands, U.S."
+WF,Wallis and Futuna
+EH,Western Sahara
+YE,Yemen
+ZM,Zambia
+UZ,Uzbekistan
+AX,Åland Islands
+ZW,Zimbabwe
+TC,Turks and Caicos Islands
+AE,United Arab Emirates
+VN,Viet Nam
+UG,Uganda
+MD,"Moldova, Republic of"
+LI,Liechtenstein
+LB,Lebanon
