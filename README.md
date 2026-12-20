@@ -1,6 +1,6 @@
-# ATP Tour: Big Data Storage (Grupo 4)
+# ATP Tour: Armazenamento para Big Data (Grupo 4)
 
-Projeto da unidade curricular Big Data Storage (ISCTE). Os dados de jogos ATP (`atpplayers.json`) são limpos e estruturados em MongoDB, exportados para CSV e carregados num modelo relacional em MySQL.
+Projeto da unidade curricular **Armazenamento para Big Data (ABD)** (*Big Data Storage*), ISCTE – Instituto Universitário de Lisboa, ano letivo 2026/27. Os dados de jogos ATP (`atpplayers.json`) são limpos e estruturados em MongoDB, exportados para CSV e carregados num modelo relacional em MySQL.
 
 Autores: Badmus, Carvalho, Pena.
 
